@@ -1,0 +1,52 @@
+.background {
+    -fx-background-color: #1e1e1e;
+}
+.button {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+}
+.button:hover {
+    -fx-background-color: #555555;
+}
+.stats-label {
+    -fx-text-fill: #00ff00;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.text-flow {
+    -fx-background-color: #252526;
+    -fx-padding: 10;
+}
+.text-correct {
+    -fx-fill: #aaaaaa;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 18px;
+}
+.text-error {
+    -fx-fill: #ff0000;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 18px;
+    -fx-underline: true;
+}
+.text-current {
+    -fx-fill: #ffffff;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 18px;
+    -fx-underline: true;
+}
+.text-pending {
+    -fx-fill: #666666;
+    -fx-font-family: 'Courier New';
+    -fx-font-size: 18px;
+}
+.key-bg {
+    -fx-fill: #333333;
+    -fx-stroke: #555555;
+}
+.key-text {
+    -fx-fill: #ffffff;
+    -fx-font-family: 'Courier New';
+}
+.key-pressed {
+    -fx-fill: #007acc;
+}

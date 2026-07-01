@@ -1,0 +1,6 @@
+{
+  "title": "Factorial Recursion",
+  "description": "Calculate factorial using a recursive method.",
+  "code": "public int factorial(int n) {\n    if (n == 0 || n == 1) {\n        return 1;\n    }\n    return n * factorial(n - 1);\n}",
+  "explanation": "A method calling itself with a base case to prevent infinite loops."
+}
